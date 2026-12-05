@@ -1,5 +1,5 @@
 ---
-author: "Macbeth, Thane of Glamis" 
+author: "Mohammed Moinuddin PhD CStat FHEA" 
 
 format:
   academic-cv-quarto-typst:
